@@ -44,6 +44,14 @@ export const projects = [
     live: 'https://serial.hueyventures.org',
   },
   {
+    id: 'hash-studio',
+    name: 'Hash Studio',
+    desc: 'UUID v4 and v7 generator, plus MD5 and SHA checksums for files and text. Runs in the browser.',
+    tags: ['JavaScript', 'Web Crypto', 'Utility'],
+    github: 'https://github.com/jhueyx/hash-studio',
+    live: 'https://hash.hueyventures.org',
+  },
+  {
     id: 'argus',
     name: 'Argus',
     desc: 'Post-transaction fraud and AML monitoring prototype: governed rules compile to Snowflake SQL, pass a backtest and independent approval, then feed alerts and case review.',

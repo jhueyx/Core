@@ -46,7 +46,7 @@ export const projects = [
   {
     id: 'hash-studio',
     name: 'Hash Studio',
-    desc: 'UUIDs, file checksums, Base64/URL/hex encoding, JWT decoding and timestamp conversion. Runs in the browser.',
+    desc: 'UUIDs, passwords and keys, file checksums, Base64/URL/hex encoding, JWT decoding, and time and number conversion. Works offline.',
     tags: ['JavaScript', 'Web Crypto', 'Utility'],
     github: 'https://github.com/jhueyx/hash-studio',
     live: 'https://hash.hueyventures.org',

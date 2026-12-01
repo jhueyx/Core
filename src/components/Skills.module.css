@@ -38,7 +38,7 @@
 
 .pill:hover {
   color: var(--text);
-  border-color: rgba(138, 180, 255, 0.3);
+  border-color: rgba(194, 168, 117, 0.3);
 }
 
 @media (max-width: 760px) {

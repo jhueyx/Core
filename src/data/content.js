@@ -58,9 +58,9 @@ export const projects = [
 ];
 
 export const skills = [
-  { category: 'Languages', items: ['Python', 'SQL', 'R', 'Java', 'JavaScript'] },
+  { category: 'Languages', items: ['Python', 'SQL', 'R', 'Java', 'JavaScript', 'TypeScript', 'HTML', 'CSS', 'Swift'] },
   { category: 'Risk & Analytics', items: ['Credit Risk', 'Fraud Strategy', 'Trust & Safety', 'Decision Systems'] },
-  { category: 'Tools & Infra', items: ['Snowflake', 'PostgreSQL', 'Supabase', 'dbt', 'Tableau', 'Looker', 'React', 'Next.js', 'Vercel', 'GitHub Actions', 'Git', 'JIRA'] },
+  { category: 'Tools & Infra', items: ['Snowflake', 'PostgreSQL', 'Supabase', 'dbt', 'pandas', 'Tableau', 'Looker', 'React', 'Next.js', 'Tailwind CSS', 'Vite', 'Vercel', 'Cloudflare Workers', 'GitHub Actions', 'Git', 'JIRA', 'Claude API'] },
   { category: 'Domains', items: ['Fintech', 'Marketplace', 'Financial Services', 'Payments', 'Gig Economy'] },
 ];
 

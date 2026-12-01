@@ -46,7 +46,7 @@ export const projects = [
   {
     id: 'hash-studio',
     name: 'Hash Studio',
-    desc: 'UUID v4 and v7 generator, plus MD5 and SHA checksums for files and text. Runs in the browser.',
+    desc: 'UUIDs, file checksums, Base64/URL/hex encoding, JWT decoding and timestamp conversion. Runs in the browser.',
     tags: ['JavaScript', 'Web Crypto', 'Utility'],
     github: 'https://github.com/jhueyx/hash-studio',
     live: 'https://hash.hueyventures.org',

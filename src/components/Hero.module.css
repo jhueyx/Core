@@ -10,7 +10,7 @@
   align-items: center;
   gap: 10px;
   color: var(--accent);
-  border: 1px solid rgba(138, 180, 255, 0.24);
+  border: 1px solid rgba(194, 168, 117, 0.24);
   background: var(--accent-soft);
   padding: 8px 14px;
   border-radius: 999px;
@@ -47,12 +47,12 @@
   display: block;
   font-size: clamp(24px, 4vw, 46px);
   letter-spacing: -0.05em;
-  color: #dfe6f3;
+  color: #d8d2c8;
   font-weight: 520;
   transition: opacity 0.32s ease, transform 0.32s ease;
 }
 
-html.light .role { color: #2c3e55; }
+html.light .role { color: #3a342d; }
 
 .summary {
   margin: 24px 0 0;

@@ -85,6 +85,29 @@ html.light .tag {
   border-color: rgba(59, 114, 208, 0.2);
 }
 
+/* An odd last card spans the row so the 2-column grid has no empty cell. */
+.card:last-of-type:nth-of-type(odd) {
+  grid-column: 1 / -1;
+}
+
+.more {
+  grid-column: 1 / -1;
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--soft);
+}
+
+.more a {
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.more a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 @media (max-width: 760px) {
   .grid { grid-template-columns: 1fr; }
 }

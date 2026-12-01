@@ -35,6 +35,9 @@ export default function Projects() {
               </div>
             </motion.article>
           ))}
+          <p className={pStyles.more}>
+            More at <a href="https://hueyventures.org">hueyventures.org</a>
+          </p>
         </div>
       </div>
     </motion.section>

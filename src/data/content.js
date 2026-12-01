@@ -15,7 +15,7 @@ export const projects = [
   },
   {
     id: 'monitor',
-    name: 'Monitor',
+    name: 'Options Intelligence',
     desc: 'Options dashboard that scores covered calls, cash-secured puts, and LEAPS, and tracks open positions with live P&L and Greeks.',
     tags: ['React', 'Schwab API', 'Finance'],
     live: 'https://monitor.hueyventures.org',
@@ -35,12 +35,32 @@ export const projects = [
     tags: ['Vanilla JS', 'Supabase', 'PWA'],
     live: 'https://habits.hueyventures.org',
   },
+  {
+    id: 'serial-studio',
+    name: 'Serial Studio',
+    desc: 'Hexadecimal serial number generator with CSV export.',
+    tags: ['HTML', 'JavaScript', 'Utility'],
+    github: 'https://github.com/jhueyx/serial-generator',
+    live: 'https://serial.hueyventures.org',
+  },
+  {
+    id: 'argus',
+    name: 'Argus',
+    desc: 'Post-transaction fraud and AML monitoring prototype: governed rules compile to Snowflake SQL, pass a backtest and independent approval, then feed alerts and case review.',
+    tags: ['Next.js', 'Snowflake', 'PostgreSQL'],
+  },
+  {
+    id: 'sentinel',
+    name: 'Sentinel',
+    desc: 'AI-assisted design review for fraud controls. Works through a rule interactively, keeps a running exposure table, and exports a Word assessment report.',
+    tags: ['React', 'Claude API', 'Risk'],
+  },
 ];
 
 export const skills = [
-  { category: 'Languages', items: ['Python', 'SQL', 'Snowflake', 'PostgreSQL', 'R', 'JavaScript'] },
+  { category: 'Languages', items: ['Python', 'SQL', 'R', 'JavaScript'] },
   { category: 'Risk & Analytics', items: ['Credit Risk', 'Fraud Strategy', 'Trust & Safety', 'Decision Systems'] },
-  { category: 'Tools & Infra', items: ['Supabase', 'dbt', 'Tableau', 'Looker', 'Vercel', 'Next.js', 'GitHub Actions', 'GitHub', 'Git', 'JIRA'] },
+  { category: 'Tools & Infra', items: ['Snowflake', 'PostgreSQL', 'Supabase', 'dbt', 'Tableau', 'Looker', 'React', 'Next.js', 'Vercel', 'GitHub Actions', 'Git', 'JIRA'] },
   { category: 'Domains', items: ['Fintech', 'Marketplace', 'Financial Services', 'Payments', 'Gig Economy'] },
 ];
 

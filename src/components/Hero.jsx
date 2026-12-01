@@ -8,6 +8,8 @@ export default function Hero() {
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
+    // Respect the OS "reduce motion" setting: show the first role and don't rotate.
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
     const id = setInterval(() => {
       setVisible(false);
       setTimeout(() => {
@@ -27,7 +29,9 @@ export default function Hero() {
       >
         <h1 className={styles.name}>Jason Huey</h1>
 
-        <div className={styles.roleWrap} aria-live="polite" aria-atomic="true">
+        {/* Screen readers get the full list once instead of an announcement every few seconds. */}
+        <p className="sr-only">{roles.join(', ')}</p>
+        <div className={styles.roleWrap} aria-hidden="true">
           <span
             className={styles.role}
             style={{ opacity: visible ? 1 : 0, transform: visible ? 'translateY(0)' : 'translateY(8px)' }}
